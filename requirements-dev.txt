@@ -1,0 +1,4 @@
+-r requirements.txt
+httpx==0.28.1
+coverage==7.10.7
+playwright==1.62.0
