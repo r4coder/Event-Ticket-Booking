@@ -116,11 +116,3 @@ Add the original AI history using the instructions in [prompts](prompts/README.m
 ![Eventline discovery on a narrow screen](docs/mobile.jpg)
 
 Photo sources are listed in [image credits](docs/IMAGE-CREDITS.md).
-
-## My AI Usage
-
-Codex in ChatGPT was the AI tool used to generate this implementation. The user provided the Incubyte brief and requested a completed ZIP. Codex wrote the API tests first, implemented the database and API, built the React UI, ran the test suite and browser workflows, and prepared the README and submission bundle.
-
-The AI-assisted workflow made it possible to turn the booking and cancellation rules into executable checks early. The concurrency cases were particularly valuable because a UI demonstration alone would not reveal whether two requests could consume the same seat or return it twice. The test report records what was actually verified with the running application. The generated work and its test results are distinct from any manual implementation or review the submitter subsequently performs.
-
-Codex is credited in each generated commit. See [the prompt history folder](prompts/README.md) for the remaining step required by the brief before submission.
